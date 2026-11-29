@@ -10,12 +10,12 @@
 # No need to call f.close() separately.
 
 #Writing on a file
-with open("sample.text", "w") as f:
+with open("sample.txt", "w") as f:
     f.write("Python Practical Unit-3\n")
     f.writelines(["Line 2: File Handling\n", "Line 3: Learning Khatarnak"])
 
     print("File Name: ", f.name)
     print("Mode: ", f.mode)
-    print("Is Closed inside: ", f.closed)
+    print("Is File Closed: ", f.closed)
 
-print("Is Closed inside: ", f.closed)       #'with' block has closed.
+print("Is File Closed: ", f.closed)       #'with' block has closed.
