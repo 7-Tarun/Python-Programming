@@ -1,4 +1,4 @@
-# Exception Handling & Assertions
+# Exception Handling
 
 # try: Contains risky code that may raise an exception.
 # except: Handles the exception (e.g., ValueError, ZeroDivisionError).
